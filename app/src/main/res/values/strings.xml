@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">MOUSOMI AI</string>
+    <string name="greeting_title">Hello, Anup!</string>
+    <string name="greeting_subtitle">How can I help you today?</string>
+    <string name="model_gemini_live_api">Gemini Live API</string>
+    <string name="feature_create_image">Create\nImage</string>
+    <string name="feature_deep_research">Deep\nResearch</string>
+    <string name="feature_learning_mode">Learning\nMode</string>
+    <string name="feature_write_code">Write\nCode</string>
+    <string name="latest_news_title">Latest News</string>
+    <string name="see_all">See All</string>
+    <string name="news_empty_title">No news headlines yet</string>
+    <string name="news_empty_subtitle">Headlines will appear here once a live news feed is connected</string>
+    <string name="ask_mousomi_hint">Ask Mousomi</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_select_model">Select AI model</string>
+    <string name="cd_mousomi_logo">MOUSOMI AI sparkle logo</string>
+    <string name="cd_add_attachment">Add attachment</string>
+    <string name="cd_voice_input">Voice input</string>
+    <string name="cd_live_orb">Launch Live Assistant</string>
+    <string name="accessibility_service_label">MOUSOMI AI Assistant Service</string>
+    <string name="accessibility_service_description">Optional user-enabled assistant helper. Does not read or transmit unrelated screen content without explicit authorization.</string>
+    <string name="live_share_screen_prompt">Share screen with Mousomi Live</string>
+    <string name="recent_conversations_title">Recent Conversations</string>
+    <string name="stop_all_tasks">Stop All</string>
+    <string name="select_screen_region">Select Screen Region</string>
+</resources>

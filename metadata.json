@@ -1,0 +1,6 @@
+{
+  "name": "MOUSOMI AI",
+  "description": "MOUSOMI AI — Intelligent assistant with a dark neon glassmorphic home interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
